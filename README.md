@@ -16,6 +16,10 @@ This repository contains lab experiments, documentation, codes, and execution sc
 | **Experiment 6** | Network Scanning & Security Assessment | Execution Guide & Screenshots |
 | **Experiment 7** | System & Network Vulnerability Analysis | Notes & Execution Screenshots |
 | **Experiment 8** | Practical Security & Exploitation Demonstrations | Notes & Execution Screenshots |
+| **Experiment 9** | Cookie Inspection & Cookie-Grabbing Attack Prevention using Wireshark & Cookie Editor | Notes & Execution Screenshots |
+| **Experiment 10** | Keystroke Logging Demonstration & Analysis | Source Code & Execution Guide |
+| **Experiment 11** | Phishing Detection & Mitigation using GoPhish | Simulation Guide & Screenshots |
+| **Experiment 12** | Next-Generation Firewall Setup & Configuration using pfSense | Setup Guide & Execution Screenshots |
 
 ---
 
